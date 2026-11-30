@@ -1,7 +1,6 @@
 
 -- LAB-03 Actividad 1 — Calidad de datos desde la operación
 -- Alumno : Navarrete Diaz Luis Alejandro
--- psql -U postgres -d comercial -a -f sql\01-verificaciones-calidad.sql
 
 -- Registros capturados con errores
 INSERT INTO clientes (nombre, correo, telefono, rfc, edad, ciudad, codigo_postal) VALUES

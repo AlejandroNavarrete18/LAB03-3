@@ -1,8 +1,5 @@
 # Evidencia 01 — Calidad de datos desde la operación
 
-## Comandos ejecutados
-Script `sql/01-verificaciones-calidad.sql` (inserta dos registros con errores y ejecuta cinco verificaciones). Los registros **no se eliminaron**: forman parte de los hallazgos.
-
 ## Salida
 ```
 1- Registros capturados con errores

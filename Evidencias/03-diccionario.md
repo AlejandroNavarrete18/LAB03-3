@@ -1,9 +1,5 @@
 # Evidencia 03 — Diccionario de datos operativo
 
-## Comandos ejecutados
-1. Script `sql/02-comentarios-diccionario.sql`: `COMMENT` en la tabla y en todas sus columnas, consulta del diccionario y verificación de los `COMMENT` en la bitácora.
-2. Exportación a CSV desde PowerShell: `evidencias/diccionario-clientes.csv`.
-
 ## Salida
 ## Diccionario: metadatos estructurales + comentarios
 | # | columna | tipo | longitud | nulo | default | descripcion |

@@ -1,6 +1,5 @@
 -- LAB-03 Actividad 3 — Diccionario de datos operativo dentro del motor
 -- Alumno: Navarrete Diaz Luis Alejandro Navarrete Diaz
---   psql -U postgres -d comercial -a -f sql\02-comentarios-diccionario.sql
 
 COMMENT ON TABLE clientes IS 'Clientes de Comercializadora Norte. Propietario: Gerencia Comercial. Custodio: DBA. Clasificación: confidencial (contiene datos personales).';
 COMMENT ON COLUMN clientes.id IS 'Identificador interno del cliente. Generado por el sistema.';
