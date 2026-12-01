@@ -1,0 +1,416 @@
+2026-11-30 14:57:58.253 CST [19840] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60420
+2026-11-30 14:57:58.272 CST [19840] user=postgres db=postgres app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 14:57:58.272 CST [19840] user=postgres db=postgres app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=postgres
+2026-11-30 14:58:08.311 CST [19840] user=postgres db=postgres app=[unknown] client=::1 LOG:  disconnection: session time: 0:00:10.094 user=postgres database=postgres host=::1 port=60420
+2026-11-30 14:58:24.529 CST [13224] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60428
+2026-11-30 14:58:24.539 CST [13224] user=postgres db=postgres app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 14:58:24.539 CST [13224] user=postgres db=postgres app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=postgres
+2026-11-30 14:58:34.555 CST [13224] user=postgres db=postgres app=[unknown] client=::1 LOG:  disconnection: session time: 0:00:10.031 user=postgres database=postgres host=::1 port=60428
+2026-11-30 14:58:40.941 CST [18232] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60432
+2026-11-30 14:58:40.950 CST [18232] user=postgres db=postgres app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 14:58:40.950 CST [18232] user=postgres db=postgres app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=postgres
+2026-11-30 14:58:40.958 CST [18232] user=postgres db=postgres app=[unknown] client=::1 ERROR:  relation "dba.bitacora" does not exist at character 22
+2026-11-30 14:58:40.958 CST [18232] user=postgres db=postgres app=[unknown] client=::1 STATEMENT:  SELECT count(*) FROM dba.bitacora;
+2026-11-30 14:58:50.965 CST [18232] user=postgres db=postgres app=[unknown] client=::1 LOG:  disconnection: session time: 0:00:10.030 user=postgres database=postgres host=::1 port=60432
+2026-11-30 14:59:58.923 CST [25672] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60547
+2026-11-30 14:59:58.940 CST [25672] user=postgres db=postgres app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 14:59:58.940 CST [25672] user=postgres db=postgres app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=postgres
+2026-11-30 15:00:05.834 CST [25672] user=postgres db=postgres app=[unknown] client=::1 ERROR:  relation "dba.bitacora" does not exist at character 22
+2026-11-30 15:00:05.834 CST [25672] user=postgres db=postgres app=[unknown] client=::1 STATEMENT:  SELECT count(*) FROM dba.bitacora;
+2026-11-30 15:00:15.837 CST [25672] user=postgres db=postgres app=[unknown] client=::1 LOG:  disconnection: session time: 0:00:16.921 user=postgres database=postgres host=::1 port=60547
+2026-11-30 15:00:45.876 CST [14064] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60609
+2026-11-30 15:00:45.919 CST [4308] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60616
+2026-11-30 15:00:45.962 CST [30844] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60621
+2026-11-30 15:00:45.979 CST [14064] user=postgres db=postgres app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:45.979 CST [14064] user=postgres db=postgres app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:45.979 CST [4308] user=postgres db=postgres app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:45.979 CST [4308] user=postgres db=postgres app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:46.004 CST [30844] user=postgres db=postgres app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:46.004 CST [30844] user=postgres db=postgres app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:46.018 CST [11876] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60624
+2026-11-30 15:00:46.025 CST [19288] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60617
+2026-11-30 15:00:46.025 CST [16364] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60625
+2026-11-30 15:00:46.043 CST [33584] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60626
+2026-11-30 15:00:46.057 CST [11876] user=postgres db=postgres app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:46.057 CST [11876] user=postgres db=postgres app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:46.083 CST [16364] user=postgres db=postgres app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:46.083 CST [16364] user=postgres db=postgres app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:46.084 CST [19288] user=postgres db=postgres app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:46.084 CST [19288] user=postgres db=postgres app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:46.085 CST [33584] user=postgres db=postgres app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:46.085 CST [33584] user=postgres db=postgres app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:46.122 CST [11952] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60631
+2026-11-30 15:00:46.152 CST [11952] user=postgres db=postgres app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:46.152 CST [11952] user=postgres db=postgres app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:46.176 CST [41684] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60632
+2026-11-30 15:00:46.209 CST [41684] user=postgres db=postgres app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:46.209 CST [41684] user=postgres db=postgres app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:48.101 CST [31596] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60728
+2026-11-30 15:00:48.118 CST [31596] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.118 CST [31596] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:48.138 CST [20092] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60730
+2026-11-30 15:00:48.150 CST [20092] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.150 CST [20092] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:48.186 CST [32384] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60736
+2026-11-30 15:00:48.201 CST [32384] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.201 CST [32384] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:48.222 CST [12636] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60737
+2026-11-30 15:00:48.233 CST [12636] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.233 CST [12636] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:48.256 CST [27496] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60740
+2026-11-30 15:00:48.275 CST [27496] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.275 CST [27496] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:48.285 CST [38680] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60731
+2026-11-30 15:00:48.296 CST [23788] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60744
+2026-11-30 15:00:48.301 CST [38680] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.301 CST [38680] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:48.306 CST [23788] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.306 CST [23788] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:48.324 CST [15804] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60745
+2026-11-30 15:00:48.334 CST [15804] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.334 CST [15804] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:48.343 CST [34740] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60750
+2026-11-30 15:00:48.359 CST [34740] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.359 CST [34740] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:48.366 CST [14608] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60743
+2026-11-30 15:00:48.384 CST [39300] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60751
+2026-11-30 15:00:48.385 CST [14608] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.385 CST [14608] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:48.395 CST [39300] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.395 CST [39300] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:48.408 CST [4708] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60752
+2026-11-30 15:00:48.417 CST [31132] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60753
+2026-11-30 15:00:48.549 CST [4708] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.549 CST [4708] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:48.557 CST [31132] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.557 CST [31132] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:48.578 CST [18156] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60761
+2026-11-30 15:00:48.586 CST [23244] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60768
+2026-11-30 15:00:48.589 CST [33956] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60770
+2026-11-30 15:00:48.595 CST [15996] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60771
+2026-11-30 15:00:48.595 CST [18156] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.595 CST [18156] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:48.597 CST [23244] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.597 CST [23244] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:48.605 CST [33956] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.605 CST [33956] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:48.614 CST [15996] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.614 CST [15996] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:48.629 CST [8616] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60777
+2026-11-30 15:00:48.637 CST [17668] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60778
+2026-11-30 15:00:48.638 CST [8616] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.638 CST [8616] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:48.647 CST [17668] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.647 CST [17668] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:48.664 CST [34252] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60780
+2026-11-30 15:00:48.670 CST [13772] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60781
+2026-11-30 15:00:48.681 CST [34252] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.681 CST [34252] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:48.685 CST [13772] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.685 CST [13772] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:48.703 CST [37528] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60782
+2026-11-30 15:00:48.708 CST [38736] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60783
+2026-11-30 15:00:48.714 CST [37528] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.714 CST [37528] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:48.718 CST [38736] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.718 CST [38736] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:48.732 CST [40572] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60776
+2026-11-30 15:00:48.742 CST [40572] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.742 CST [40572] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:48.947 CST [5024] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60789
+2026-11-30 15:00:48.951 CST [14804] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60797
+2026-11-30 15:00:48.965 CST [5024] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.965 CST [5024] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:48.970 CST [14804] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.970 CST [14804] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:48.988 CST [18184] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60798
+2026-11-30 15:00:48.993 CST [27036] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60801
+2026-11-30 15:00:48.999 CST [18184] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:48.999 CST [18184] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:49.003 CST [27036] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.003 CST [27036] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:49.022 CST [15984] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60802
+2026-11-30 15:00:49.028 CST [23556] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60803
+2026-11-30 15:00:49.040 CST [15984] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.040 CST [15984] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:49.046 CST [23556] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.046 CST [23556] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:49.070 CST [22908] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60805
+2026-11-30 15:00:49.080 CST [22908] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.080 CST [22908] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:49.161 CST [3556] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60804
+2026-11-30 15:00:49.171 CST [3556] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.171 CST [3556] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:49.397 CST [35624] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60818
+2026-11-30 15:00:49.413 CST [35624] user=postgres db=postgres app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.413 CST [35624] user=postgres db=postgres app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:49.420 CST [26200] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60819
+2026-11-30 15:00:49.439 CST [26200] user=postgres db=postgres app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.439 CST [26200] user=postgres db=postgres app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:49.448 CST [19240] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60821
+2026-11-30 15:00:49.454 CST [28308] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60822
+2026-11-30 15:00:49.464 CST [19240] user=postgres db=postgres app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.464 CST [19240] user=postgres db=postgres app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:49.466 CST [12208] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60823
+2026-11-30 15:00:49.472 CST [28308] user=postgres db=postgres app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.472 CST [28308] user=postgres db=postgres app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:49.476 CST [12208] user=postgres db=postgres app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.476 CST [12208] user=postgres db=postgres app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:49.488 CST [2196] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60824
+2026-11-30 15:00:49.495 CST [38824] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60825
+2026-11-30 15:00:49.497 CST [2196] user=postgres db=postgres app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.497 CST [2196] user=postgres db=postgres app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:49.500 CST [24872] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60826
+2026-11-30 15:00:49.506 CST [38824] user=postgres db=postgres app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.506 CST [38824] user=postgres db=postgres app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:49.517 CST [24872] user=postgres db=postgres app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.517 CST [24872] user=postgres db=postgres app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:49.521 CST [5908] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60827
+2026-11-30 15:00:49.529 CST [19200] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60828
+2026-11-30 15:00:49.537 CST [5908] user=postgres db=postgres app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.537 CST [5908] user=postgres db=postgres app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:49.538 CST [5352] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60829
+2026-11-30 15:00:49.543 CST [10596] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60820
+2026-11-30 15:00:49.545 CST [19200] user=postgres db=postgres app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.545 CST [19200] user=postgres db=postgres app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:49.550 CST [5352] user=postgres db=postgres app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.550 CST [5352] user=postgres db=postgres app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:49.554 CST [10596] user=postgres db=postgres app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.554 CST [10596] user=postgres db=postgres app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:49.559 CST [18200] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60830
+2026-11-30 15:00:49.569 CST [12160] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60831
+2026-11-30 15:00:49.569 CST [18200] user=postgres db=postgres app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.569 CST [18200] user=postgres db=postgres app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:49.576 CST [9568] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60832
+2026-11-30 15:00:49.579 CST [12160] user=postgres db=postgres app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.579 CST [12160] user=postgres db=postgres app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:49.593 CST [9568] user=postgres db=postgres app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.593 CST [9568] user=postgres db=postgres app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:49.614 CST [18036] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60833
+2026-11-30 15:00:49.625 CST [18036] user=postgres db=postgres app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:49.625 CST [18036] user=postgres db=postgres app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:56.670 CST [30040] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60843
+2026-11-30 15:00:56.686 CST [30040] user=postgres db=postgres app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 15:00:56.686 CST [30040] user=postgres db=postgres app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=postgres application_name=pgAdmin 4 - DB:postgres SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 15:00:56.836 CST [41084] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60847
+2026-11-30 15:00:56.851 CST [41084] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:56.851 CST [41084] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:56.871 CST [41748] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60848
+2026-11-30 15:00:56.881 CST [41748] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:56.881 CST [41748] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:00:56.900 CST [2140] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60849
+2026-11-30 15:00:56.915 CST [2140] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:56.915 CST [2140] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:00:56.936 CST [6216] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60850
+2026-11-30 15:00:56.945 CST [6216] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:00:56.945 CST [6216] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:01:06.218 CST [31396] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60856
+2026-11-30 15:01:06.233 CST [31396] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:01:06.233 CST [31396] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:01:06.254 CST [40592] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60857
+2026-11-30 15:01:06.263 CST [40592] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:01:06.263 CST [40592] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:01:06.284 CST [2276] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60858
+2026-11-30 15:01:06.299 CST [2276] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:01:06.299 CST [2276] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:01:06.320 CST [2844] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60859
+2026-11-30 15:01:06.329 CST [2844] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:01:06.329 CST [2844] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:01:16.493 CST [3848] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60877
+2026-11-30 15:01:16.508 CST [3848] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:01:16.508 CST [3848] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:01:16.529 CST [22256] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60878
+2026-11-30 15:01:16.539 CST [22256] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:01:16.539 CST [22256] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:01:16.560 CST [17532] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60879
+2026-11-30 15:01:16.575 CST [17532] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:01:16.575 CST [17532] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:01:16.596 CST [4428] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60880
+2026-11-30 15:01:16.606 CST [4428] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:01:16.606 CST [4428] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:01:21.331 CST [32892] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60894
+2026-11-30 15:01:21.335 CST [31412] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60895
+2026-11-30 15:01:21.346 CST [32892] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 15:01:21.346 CST [32892] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - DB:comercial SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 15:01:21.350 CST [31412] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 15:01:21.350 CST [31412] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - DB:comercial SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 15:01:21.363 CST [32892] user=postgres db=comercial app=pgAdmin 4 - DB:comercial client=::1 LOG:  disconnection: session time: 0:00:00.037 user=postgres database=comercial host=::1 port=60894
+2026-11-30 15:01:28.086 CST [26528] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60913
+2026-11-30 15:01:28.091 CST [13580] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60914
+2026-11-30 15:01:28.102 CST [26528] user=postgres db=actividades tarea app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 15:01:28.102 CST [26528] user=postgres db=actividades tarea app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=actividades tarea application_name=pgAdmin 4 - DB:actividades tarea SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 15:01:28.106 CST [13580] user=postgres db=actividades tarea app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 15:01:28.106 CST [13580] user=postgres db=actividades tarea app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=actividades tarea application_name=pgAdmin 4 - DB:actividades tarea SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 15:01:28.119 CST [26528] user=postgres db=actividades tarea app=pgAdmin 4 - DB:actividades tarea client=::1 LOG:  disconnection: session time: 0:00:00.038 user=postgres database=actividades tarea host=::1 port=60913
+2026-11-30 15:02:03.795 CST [8540] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-30 15:02:03.943 CST [8540] user= db= app= client= LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.111 s, sync=0.012 s, total=0.156 s; sync files=1, longest=0.012 s, average=0.012 s; distance=6 kB, estimate=323 kB; lsn=0/2EBC140, redo lsn=0/2EBC0E8
+2026-11-30 15:02:15.591 CST [16176] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60976
+2026-11-30 15:02:15.611 CST [16176] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 15:02:15.611 CST [16176] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - DB:actividades tarea SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 15:02:28.430 CST [9140] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60993
+2026-11-30 15:02:28.448 CST [9140] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:28.448 CST [9140] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:02:28.576 CST [2476] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60994
+2026-11-30 15:02:28.586 CST [2476] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:28.586 CST [2476] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:02:28.607 CST [12068] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60995
+2026-11-30 15:02:28.627 CST [12068] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:28.627 CST [12068] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:02:28.647 CST [34916] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60996
+2026-11-30 15:02:28.657 CST [34916] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:28.657 CST [34916] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:02:31.150 CST [17872] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61002
+2026-11-30 15:02:31.166 CST [17872] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:31.166 CST [17872] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:02:31.186 CST [20336] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61003
+2026-11-30 15:02:31.196 CST [20336] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:31.196 CST [20336] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:02:31.219 CST [29616] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61004
+2026-11-30 15:02:31.234 CST [29616] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:31.234 CST [29616] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:02:31.254 CST [10732] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61005
+2026-11-30 15:02:31.263 CST [10732] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:31.263 CST [10732] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:02:40.330 CST [12984] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61011
+2026-11-30 15:02:40.345 CST [12984] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:40.345 CST [12984] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:02:40.366 CST [39832] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61012
+2026-11-30 15:02:40.375 CST [39832] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:40.375 CST [39832] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:02:40.396 CST [4240] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61013
+2026-11-30 15:02:40.412 CST [4240] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:40.412 CST [4240] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:02:40.432 CST [29708] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61014
+2026-11-30 15:02:40.441 CST [29708] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:40.441 CST [29708] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:02:48.936 CST [32140] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61020
+2026-11-30 15:02:48.952 CST [32140] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:48.952 CST [32140] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:02:48.972 CST [22624] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61021
+2026-11-30 15:02:48.981 CST [22624] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:48.981 CST [22624] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:02:49.001 CST [28236] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61022
+2026-11-30 15:02:49.016 CST [28236] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:49.016 CST [28236] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:02:49.037 CST [11476] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61023
+2026-11-30 15:02:49.046 CST [11476] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:49.046 CST [11476] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:02:55.411 CST [38708] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61033
+2026-11-30 15:02:55.427 CST [38708] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:55.427 CST [38708] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:02:55.560 CST [29672] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61034
+2026-11-30 15:02:55.569 CST [29672] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:55.569 CST [29672] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:02:55.697 CST [27048] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61035
+2026-11-30 15:02:55.712 CST [27048] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:55.712 CST [27048] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:02:55.732 CST [17232] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61037
+2026-11-30 15:02:55.741 CST [17232] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:02:55.741 CST [17232] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:03:11.683 CST [26848] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61047
+2026-11-30 15:03:11.698 CST [26848] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:03:11.698 CST [26848] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:03:11.721 CST [30664] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61048
+2026-11-30 15:03:11.730 CST [30664] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:03:11.730 CST [30664] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:03:11.751 CST [37368] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61049
+2026-11-30 15:03:11.766 CST [37368] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:03:11.766 CST [37368] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:03:11.786 CST [29144] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61050
+2026-11-30 15:03:11.796 CST [29144] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:03:11.796 CST [29144] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:03:19.793 CST [37296] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61056
+2026-11-30 15:03:19.809 CST [37296] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:03:19.809 CST [37296] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:03:19.828 CST [31216] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61057
+2026-11-30 15:03:19.838 CST [31216] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:03:19.838 CST [31216] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:03:19.858 CST [10168] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61058
+2026-11-30 15:03:19.873 CST [10168] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:03:19.873 CST [10168] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:03:19.894 CST [24520] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61059
+2026-11-30 15:03:19.903 CST [24520] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:03:19.903 CST [24520] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:04:01.146 CST [19036] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61109
+2026-11-30 15:04:01.161 CST [19036] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:04:01.161 CST [19036] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:04:01.186 CST [1796] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61110
+2026-11-30 15:04:01.195 CST [1796] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:04:01.195 CST [1796] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:04:01.216 CST [35820] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61111
+2026-11-30 15:04:01.231 CST [35820] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:04:01.231 CST [35820] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:04:01.252 CST [20548] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61112
+2026-11-30 15:04:01.262 CST [20548] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:04:01.262 CST [20548] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:04:15.913 CST [36852] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61135
+2026-11-30 15:04:15.933 CST [36852] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 15:04:15.933 CST [36852] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - CONN:432232 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 15:04:27.460 CST [36852] user=postgres db=comercial app=pgAdmin 4 - CONN:432232 client=::1 LOG:  statement: ALTER USER postgres WITH PASSWORD '<REDACTED>';
+2026-11-30 15:04:41.148 CST [32296] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61150
+2026-11-30 15:04:41.163 CST [32296] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:04:41.163 CST [32296] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:04:41.288 CST [6344] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61151
+2026-11-30 15:04:41.297 CST [6344] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:04:41.297 CST [6344] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:04:41.318 CST [36344] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61152
+2026-11-30 15:04:41.332 CST [36344] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:04:41.332 CST [36344] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:04:41.352 CST [27304] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61153
+2026-11-30 15:04:41.362 CST [27304] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:04:41.362 CST [27304] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:04:55.048 CST [32152] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61165
+2026-11-30 15:04:55.063 CST [32152] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:04:55.063 CST [32152] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:04:55.083 CST [14388] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61166
+2026-11-30 15:04:55.092 CST [14388] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:04:55.092 CST [14388] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:04:55.113 CST [25048] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61167
+2026-11-30 15:04:55.129 CST [25048] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:04:55.129 CST [25048] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:04:55.149 CST [32176] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61168
+2026-11-30 15:04:55.159 CST [32176] user=postgres db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:04:55.159 CST [32176] user=postgres db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:05:02.136 CST [19504] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61188
+2026-11-30 15:05:02.157 CST [19504] user=postgres db=actividades tarea app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 15:05:02.157 CST [19504] user=postgres db=actividades tarea app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=actividades tarea application_name=pgAdmin 4 - CONN:1720024 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 15:05:05.720 CST [37264] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61201
+2026-11-30 15:05:05.736 CST [37264] user=postgres db=actividades tarea app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:05:05.736 CST [37264] user=postgres db=actividades tarea app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:05:05.861 CST [17276] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61202
+2026-11-30 15:05:05.871 CST [17276] user=postgres db=actividades tarea app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:05:05.871 CST [17276] user=postgres db=actividades tarea app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 15:05:05.893 CST [33500] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61203
+2026-11-30 15:05:05.908 CST [33500] user=postgres db=actividades tarea app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:05:05.908 CST [33500] user=postgres db=actividades tarea app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:05:05.929 CST [11420] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=61204
+2026-11-30 15:05:05.938 CST [11420] user=postgres db=actividades tarea app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 15:05:05.938 CST [11420] user=postgres db=actividades tarea app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-30 15:06:05.691 CST [4852] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61257
+2026-11-30 15:06:05.712 CST [4852] user=postgres db=actividades tarea app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 15:06:05.712 CST [4852] user=postgres db=actividades tarea app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=actividades tarea application_name=pgAdmin 4 - CONN:9232431 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 15:06:16.008 CST [13376] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61282
+2026-11-30 15:06:16.029 CST [13376] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 15:06:16.029 CST [13376] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - CONN:9232431 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 15:07:03.947 CST [8540] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-30 15:07:04.088 CST [8540] user= db= app= client= LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.109 s, sync=0.015 s, total=0.141 s; sync files=2, longest=0.013 s, average=0.008 s; distance=5 kB, estimate=292 kB; lsn=0/2EBD5C8, redo lsn=0/2EBD570
+2026-11-30 15:07:17.856 CST [30040] user=postgres db=postgres app=pgAdmin 4 - DB:postgres client=::1 FATAL:  terminating connection due to administrator command
+2026-11-30 15:07:17.856 CST [16176] user=postgres db=comercial app=pgAdmin 4 - DB:actividades tarea client=::1 FATAL:  terminating connection due to administrator command
+2026-11-30 15:07:17.856 CST [13376] user=postgres db=comercial app=pgAdmin 4 - CONN:9232431 client=::1 FATAL:  terminating connection due to administrator command
+2026-11-30 15:07:17.856 CST [31412] user=postgres db=comercial app=pgAdmin 4 - DB:comercial client=::1 FATAL:  terminating connection due to administrator command
+2026-11-30 15:07:17.856 CST [13580] user=postgres db=actividades tarea app=pgAdmin 4 - DB:actividades tarea client=::1 FATAL:  terminating connection due to administrator command
+2026-11-30 15:07:17.856 CST [4852] user=postgres db=actividades tarea app=pgAdmin 4 - CONN:9232431 client=::1 FATAL:  terminating connection due to administrator command
+2026-11-30 15:07:17.856 CST [19504] user=postgres db=actividades tarea app=pgAdmin 4 - CONN:1720024 client=::1 FATAL:  terminating connection due to administrator command
+2026-11-30 15:07:17.856 CST [36852] user=postgres db=comercial app=pgAdmin 4 - CONN:432232 client=::1 FATAL:  terminating connection due to administrator command
+2026-11-30 15:07:17.856 CST [31412] user=postgres db=comercial app=pgAdmin 4 - DB:comercial client=::1 LOG:  disconnection: session time: 0:05:56.526 user=postgres database=comercial host=::1 port=60895
+2026-11-30 15:07:17.856 CST [36852] user=postgres db=comercial app=pgAdmin 4 - CONN:432232 client=::1 LOG:  disconnection: session time: 0:03:01.949 user=postgres database=comercial host=::1 port=61135
+2026-11-30 15:07:17.856 CST [13376] user=postgres db=comercial app=pgAdmin 4 - CONN:9232431 client=::1 LOG:  disconnection: session time: 0:01:01.853 user=postgres database=comercial host=::1 port=61282
+2026-11-30 15:07:17.856 CST [16176] user=postgres db=comercial app=pgAdmin 4 - DB:actividades tarea client=::1 LOG:  disconnection: session time: 0:05:02.271 user=postgres database=comercial host=::1 port=60976
+2026-11-30 15:07:17.856 CST [4852] user=postgres db=actividades tarea app=pgAdmin 4 - CONN:9232431 client=::1 LOG:  disconnection: session time: 0:01:12.171 user=postgres database=actividades tarea host=::1 port=61257
+2026-11-30 15:07:17.856 CST [30040] user=postgres db=postgres app=pgAdmin 4 - DB:postgres client=::1 LOG:  disconnection: session time: 0:06:21.193 user=postgres database=postgres host=::1 port=60843
+2026-11-30 15:07:17.856 CST [13580] user=postgres db=actividades tarea app=pgAdmin 4 - DB:actividades tarea client=::1 LOG:  disconnection: session time: 0:05:49.770 user=postgres database=actividades tarea host=::1 port=60914
+2026-11-30 15:07:17.856 CST [19504] user=postgres db=actividades tarea app=pgAdmin 4 - CONN:1720024 client=::1 LOG:  disconnection: session time: 0:02:15.725 user=postgres database=actividades tarea host=::1 port=61188
+2026-11-30 15:07:17.868 CST [8540] user= db= app= client= LOG:  shutting down
+2026-11-30 15:07:17.871 CST [8540] user= db= app= client= LOG:  checkpoint starting: shutdown immediate
+2026-11-30 15:07:17.885 CST [8540] user= db= app= client= LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.018 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=262 kB; lsn=0/2EBD678, redo lsn=0/2EBD678
+

@@ -1,0 +1,190 @@
+2026-11-17 17:14:51 CST LOG:  empezando checkpoint: time
+2026-11-17 17:14:51 CST LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.103 s, sync=0.003 s, total=0.127 s; sync files=1, longest=0.003 s, average=0.003 s; distance=5 kB, estimate=5 kB; lsn=0/29479A0, redo lsn=0/2947948
+2026-11-17 17:24:51 CST LOG:  empezando checkpoint: time
+2026-11-17 17:24:51 CST LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.102 s, sync=0.005 s, total=0.130 s; sync files=1, longest=0.005 s, average=0.005 s; distance=7 kB, estimate=7 kB; lsn=0/29497D8, redo lsn=0/2949780
+2026-11-17 17:29:51 CST LOG:  empezando checkpoint: time
+2026-11-17 17:29:52 CST LOG:  checkpoint complete: wrote 6 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.606 s, sync=0.022 s, total=0.651 s; sync files=4, longest=0.013 s, average=0.006 s; distance=41 kB, estimate=41 kB; lsn=0/2953E30, redo lsn=0/2953DD8
+2026-11-17 17:58:57 CST ERROR:  error de sintaxis en o cerca de Â«psqlÂ» en carÃ¡cter 1
+2026-11-17 17:58:57 CST SENTENCIA:  psql -U postgres -d comercia
+	SELECT version();
+2026-11-17 17:59:03 CST LOG:  no se pudo recibir datos del cliente: unrecognized winsock error 10054
+2026-11-17 17:59:21 CST LOG:  no se pudo recibir datos del cliente: unrecognized winsock error 10054
+2026-11-17 17:59:51 CST LOG:  empezando checkpoint: time
+2026-11-17 18:01:31 CST LOG:  checkpoint complete: wrote 990 buffers (6.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=99.764 s, sync=0.809 s, total=100.593 s; sync files=302, longest=0.006 s, average=0.003 s; distance=4652 kB, estimate=4652 kB; lsn=0/2DDEF50, redo lsn=0/2DDEEC0
+2026-11-17 18:04:51 CST LOG:  empezando checkpoint: time
+2026-11-17 18:04:56 CST LOG:  checkpoint complete: wrote 50 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.042 s, sync=0.093 s, total=5.154 s; sync files=39, longest=0.004 s, average=0.003 s; distance=178 kB, estimate=4204 kB; lsn=0/2E0BA48, redo lsn=0/2E0B9F0
+2026-11-17 18:05:28 CST ERROR:  syntax error at or near "\" en carÃ¡cter 1
+2026-11-17 18:05:28 CST SENTENCIA:  \password app_ventas
+	\password soporte_ana
+2026-11-17 18:05:30 CST ERROR:  error de sintaxis en o cerca de Â«\Â» en carÃ¡cter 1
+2026-11-17 18:05:30 CST SENTENCIA:  \password app_ventas
+2026-11-17 18:05:33 CST ERROR:  error de sintaxis en o cerca de Â«\Â» en carÃ¡cter 1
+2026-11-17 18:05:33 CST SENTENCIA:  \password soporte_ana
+2026-11-17 18:09:51 CST LOG:  empezando checkpoint: time
+2026-11-17 18:09:51 CST LOG:  checkpoint complete: wrote 7 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.706 s, sync=0.020 s, total=0.739 s; sync files=8, longest=0.003 s, average=0.003 s; distance=9 kB, estimate=3785 kB; lsn=0/2E0DE90, redo lsn=0/2E0DE38
+2026-11-17 18:19:51 CST LOG:  empezando checkpoint: time
+2026-11-17 18:19:52 CST LOG:  checkpoint complete: wrote 3 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.302 s, sync=0.009 s, total=0.846 s; sync files=2, longest=0.006 s, average=0.005 s; distance=19 kB, estimate=3408 kB; lsn=0/2E12CB0, redo lsn=0/2E12C58
+2026-11-17 18:28:53 CST ERROR:  ALTER SYSTEM cannot run inside a transaction block
+2026-11-17 18:28:53 CST SENTENCIA:  ALTER SYSTEM SET logging_collector = on;
+	SELECT name, setting, pending_restart FROM pg_settings WHERE name = 'logging_collector';
+2026-11-17 18:32:30 CST ERROR:  syntax error at end of input at character 28
+2026-11-17 18:32:30 CST SENTENCIA:  CREATE VIEW dba.bitacora AS
+2026-11-17 18:34:51 CST LOG:  empezando checkpoint: time
+2026-11-17 18:34:54 CST LOG:  checkpoint complete: wrote 26 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.626 s, sync=0.045 s, total=2.685 s; sync files=23, longest=0.004 s, average=0.002 s; distance=99 kB, estimate=3077 kB; lsn=0/2E2BC20, redo lsn=0/2E2BBC8
+2026-11-17 18:39:51 CST LOG:  empezando checkpoint: time
+2026-11-17 18:39:51 CST LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.102 s, sync=0.003 s, total=0.123 s; sync files=1, longest=0.003 s, average=0.003 s; distance=4 kB, estimate=2770 kB; lsn=0/2E2CEA8, redo lsn=0/2E2CE50
+2026-11-17 18:49:51 CST LOG:  empezando checkpoint: time
+2026-11-17 18:49:51 CST LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.101 s, sync=0.005 s, total=0.124 s; sync files=2, longest=0.003 s, average=0.003 s; distance=1 kB, estimate=2493 kB; lsn=0/2E2D338, redo lsn=0/2E2D2E0
+2026-11-17 18:58:44 CST ERROR:  syntax error at or near "LTER" en carÃ¡cter 1
+2026-11-17 18:58:44 CST SENTENCIA:  LTER SYSTEM SET log_disconnections = on;
+2026-11-17 19:00:17.627 CST [12140] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 LOG:  statement: ALTER SYSTEM SET log_connections = on;
+	ALTER SYSTEM SET log_disconnections = on;
+	ALTER SYSTEM SET log_line_prefix = '%m [%p] user=%u db=%d app=%a client=%h ';
+	ALTER SYSTEM SET log_statement = 'ddl';
+	SELECT pg_reload_conf();
+2026-11-17 19:00:17.627 CST [12140] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 ERROR:  ALTER SYSTEM cannot run inside a transaction block
+2026-11-17 19:00:17.627 CST [12140] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 SENTENCIA:  ALTER SYSTEM SET log_connections = on;
+	ALTER SYSTEM SET log_disconnections = on;
+	ALTER SYSTEM SET log_line_prefix = '%m [%p] user=%u db=%d app=%a client=%h ';
+	ALTER SYSTEM SET log_statement = 'ddl';
+	SELECT pg_reload_conf();
+2026-11-17 19:01:01.821 CST [31804] user=[desconocido] db=[desconocido] app=[desconocido] client=::1 LOG:  conexión recibida: host=::1 port=59070
+2026-11-17 19:01:01 CST LOG:  no se pudo recibir datos del cliente: unrecognized winsock error 10054
+2026-11-17 19:01:01.837 CST [31804] user=postgres db=comercial app=[desconocido] client=::1 LOG:  conexión autenticada: identidad=«postgres» método=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-17 19:01:01.837 CST [31804] user=postgres db=comercial app=[desconocido] client=::1 LOG:  conexión autorizada: usuario=postgres base_de_datos=comercial nombre_de_aplicación=pgAdmin 4 - CONN:6989817 SSL habilitado (protocolo=TLSv1.3, cifrado=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-17 19:01:01.840 CST [31804] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 LOG:  desconexiÃ³n: duraciÃ³n de sesiÃ³n: 0:00:00.028 usuario=postgres base=comercial host=::1 port=59070
+2026-11-17 19:01:01.867 CST [20388] user=[desconocido] db=[desconocido] app=[desconocido] client=::1 LOG:  conexión recibida: host=::1 port=59074
+2026-11-17 19:01:01.882 CST [20388] user=postgres db=comercial app=[desconocido] client=::1 LOG:  conexión autenticada: identidad=«postgres» método=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-17 19:01:01.882 CST [20388] user=postgres db=comercial app=[desconocido] client=::1 LOG:  conexión autorizada: usuario=postgres base_de_datos=comercial nombre_de_aplicación=pgAdmin 4 - CONN:6989817 SSL habilitado (protocolo=TLSv1.3, cifrado=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-17 19:01:01.885 CST [20388] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 LOG:  desconexiÃ³n: duraciÃ³n de sesiÃ³n: 0:00:00.027 usuario=postgres base=comercial host=::1 port=59074
+2026-11-17 19:01:05.049 CST [14632] user=[desconocido] db=[desconocido] app=[desconocido] client=::1 LOG:  conexión recibida: host=::1 port=59084
+2026-11-17 19:01:05.065 CST [14632] user=postgres db=postgres app=[desconocido] client=::1 LOG:  conexión autenticada: identidad=«postgres» método=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-17 19:01:05.065 CST [14632] user=postgres db=postgres app=[desconocido] client=::1 LOG:  conexión autorizada: usuario=postgres base_de_datos=postgres nombre_de_aplicación=pgAdmin 4 - DB:postgres SSL habilitado (protocolo=TLSv1.3, cifrado=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-17 19:01:05.198 CST [20540] user=[desconocido] db=[desconocido] app=[desconocido] client=::1 LOG:  conexión recibida: host=::1 port=59091
+2026-11-17 19:01:05.204 CST [11148] user=[desconocido] db=[desconocido] app=[desconocido] client=::1 LOG:  conexión recibida: host=::1 port=59092
+2026-11-17 19:01:05.215 CST [20540] user=postgres db=comercial app=[desconocido] client=::1 LOG:  conexión autenticada: identidad=«postgres» método=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-17 19:01:05.215 CST [20540] user=postgres db=comercial app=[desconocido] client=::1 LOG:  conexión autorizada: usuario=postgres base_de_datos=comercial nombre_de_aplicación=pgAdmin 4 - DB:comercial SSL habilitado (protocolo=TLSv1.3, cifrado=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-17 19:01:05.220 CST [11148] user=postgres db=comercial app=[desconocido] client=::1 LOG:  conexión autenticada: identidad=«postgres» método=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-17 19:01:05.220 CST [11148] user=postgres db=comercial app=[desconocido] client=::1 LOG:  conexión autorizada: usuario=postgres base_de_datos=comercial nombre_de_aplicación=pgAdmin 4 - DB:comercial SSL habilitado (protocolo=TLSv1.3, cifrado=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-17 19:01:05.230 CST [20540] user=postgres db=comercial app=pgAdmin 4 - DB:comercial client=::1 LOG:  disconnection: session time: 0:00:00.043 user=postgres database=comercial host=::1 port=59091
+2026-11-17 19:01:15.167 CST [12108] user=[desconocido] db=[desconocido] app=[desconocido] client=::1 LOG:  conexión recibida: host=::1 port=59112
+2026-11-17 19:01:15.185 CST [12108] user=postgres db=comercial app=[desconocido] client=::1 LOG:  conexión autenticada: identidad=«postgres» método=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-17 19:01:15.185 CST [12108] user=postgres db=comercial app=[desconocido] client=::1 LOG:  conexión autorizada: usuario=postgres base_de_datos=comercial nombre_de_aplicación=pgAdmin 4 - CONN:6989817 SSL habilitado (protocolo=TLSv1.3, cifrado=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-17 19:02:19.245 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 ERROR:  invalid byte sequence for encoding "UTF8": 0xf3 0x6e 0x20 0x72
+2026-11-17 19:02:19.245 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 SENTENCIA:  SELECT num, linea FROM dba.bitacora ORDER BY num DESC LIMIT 6;
+2026-11-17 19:02:25.357 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 ERROR:  secuencia de bytes no vÃ¡lida para codificaciÃ³n Â«UTF8Â»: 0xf3 0x6e 0x20 0x72
+2026-11-17 19:02:25.357 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 SENTENCIA:  SELECT num, linea FROM dba.bitacora ORDER BY num DESC LIMIT 6;
+2026-11-17 19:03:41.306 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 ERROR:  secuencia de bytes no vÃ¡lida para codificaciÃ³n Â«UTF8Â»: 0xf3 0x6e 0x20 0x72
+2026-11-17 19:03:41.306 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 SENTENCIA:  SELECT num, linea FROM dba.bitacora ORDER BY num DESC LIMIT 6;
+2026-11-17 19:03:59.085 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 LOG:  sentencia: ALTER SYSTEM SET lc_messages = 'C';
+	SELECT pg_reload_conf();
+2026-11-17 19:03:59.086 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 ERROR:  ALTER SYSTEM no puede ser ejecutado dentro de un bloque de transacciÃ³n
+2026-11-17 19:03:59.086 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 SENTENCIA:  ALTER SYSTEM SET lc_messages = 'C';
+	SELECT pg_reload_conf();
+2026-11-17 19:04:08.382 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 LOG:  sentencia: ALTER SYSTEM SET lc_messages = 'C';
+2026-11-17 19:04:20.246 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 ERROR:  invalid byte sequence for encoding "UTF8": 0xf3 0x6e 0x20 0x72
+2026-11-17 19:04:20.246 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 STATEMENT:  SELECT num, linea FROM dba.bitacora ORDER BY num DESC LIMIT 6;
+2026-11-17 19:04:58.240 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 ERROR:  invalid byte sequence for encoding "UTF8": 0xf3 0x6e 0x20 0x72
+2026-11-17 19:04:58.240 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 STATEMENT:  SELECT num, linea FROM dba.bitacora ORDER BY num DESC LIMIT 6;
+2026-11-17 19:05:14.361 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 LOG:  statement: CREATE OR REPLACE VIEW dba.bitacora AS
+	SELECT t.n AS num, t.linea
+	FROM regexp_split_to_table(
+	       convert_from(pg_read_binary_file(pg_current_logfile()), 'WIN1252'), E'\n')
+	     WITH ORDINALITY AS t(linea, n)
+	WHERE t.linea <> '';
+2026-11-17 19:05:14.366 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 ERROR:  cannot change collation of view column "linea" from "default" to "C"
+2026-11-17 19:05:14.366 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 STATEMENT:  CREATE OR REPLACE VIEW dba.bitacora AS
+	SELECT t.n AS num, t.linea
+	FROM regexp_split_to_table(
+	       convert_from(pg_read_binary_file(pg_current_logfile()), 'WIN1252'), E'\n')
+	     WITH ORDINALITY AS t(linea, n)
+	WHERE t.linea <> '';
+2026-11-17 19:05:46.581 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 ERROR:  invalid byte sequence for encoding "UTF8": 0xf3 0x6e 0x20 0x72
+2026-11-17 19:05:46.581 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 STATEMENT:  SELECT num, linea FROM dba.bitacora ORDER BY num DESC LIMIT 6;
+2026-11-17 19:09:51.575 CST [8540] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-17 19:09:51.594 CST [8540] user= db= app= client= LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.003 s, total=0.020 s; sync files=1, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=2244 kB; lsn=0/2E2D4D0, redo lsn=0/2E2D478
+2026-11-17 19:10:31.496 CST [12140] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=59877
+2026-11-17 19:10:31.516 CST [12140] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "app_ventas"
+2026-11-17 19:10:31.516 CST [12140] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-17 19:10:31.536 CST [2952] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=59878
+2026-11-17 19:10:31.545 CST [2952] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "app_ventas"
+2026-11-17 19:10:31.545 CST [2952] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-17 19:10:41.345 CST [27700] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=59897
+2026-11-17 19:10:41.365 CST [27700] user=usuario_inexistente db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "usuario_inexistente"
+2026-11-17 19:10:41.365 CST [27700] user=usuario_inexistente db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Role "usuario_inexistente" does not exist.
+	Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-17 19:10:41.385 CST [18576] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=59898
+2026-11-17 19:10:41.393 CST [18576] user=usuario_inexistente db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "usuario_inexistente"
+2026-11-17 19:10:41.393 CST [18576] user=usuario_inexistente db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Role "usuario_inexistente" does not exist.
+	Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 115: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-17 19:10:53.721 CST [21492] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=59916
+2026-11-17 19:10:53.744 CST [21492] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="app_ventas" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:115)
+2026-11-17 19:10:53.744 CST [21492] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=app_ventas database=comercial application_name=appventas-web SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-17 19:10:53.777 CST [21492] user=app_ventas db=comercial app=appventas-web client=127.0.0.1 LOG:  disconnection: session time: 0:00:00.062 user=app_ventas database=comercial host=127.0.0.1 port=59916
+2026-11-17 19:11:31.694 CST [12040] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=59978
+2026-11-17 19:11:31.710 CST [12040] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-17 19:11:31.710 CST [12040] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - CONN:4418675 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-17 19:11:35.341 CST [12040] user=postgres db=comercial app=pgAdmin 4 - CONN:4418675 client=::1 ERROR:  invalid byte sequence for encoding "UTF8": 0xf3 0x6e 0x20 0x72
+2026-11-17 19:11:35.341 CST [12040] user=postgres db=comercial app=pgAdmin 4 - CONN:4418675 client=::1 STATEMENT:  SELECT linea FROM dba.bitacora WHERE linea LIKE '%client=127.0.0.1%' ORDER BY num;
+2026-11-17 19:12:40.239 CST [12040] user=postgres db=comercial app=pgAdmin 4 - CONN:4418675 client=::1 ERROR:  invalid byte sequence for encoding "UTF8": 0xf3 0x6e 0x20 0x72
+2026-11-17 19:12:40.239 CST [12040] user=postgres db=comercial app=pgAdmin 4 - CONN:4418675 client=::1 STATEMENT:  SELECT linea FROM dba.bitacora WHERE linea LIKE '%client=127.0.0.1%' ORDER BY num;
+2026-11-17 19:12:47.119 CST [22028] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60118
+2026-11-17 19:12:47.140 CST [22028] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-17 19:12:47.140 CST [22028] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - CONN:4418675 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-17 19:12:47.143 CST [22028] user=postgres db=comercial app=pgAdmin 4 - CONN:4418675 client=::1 LOG:  disconnection: session time: 0:00:00.032 user=postgres database=comercial host=::1 port=60118
+2026-11-17 19:12:47.144 CST [12040] user=postgres db=comercial app=pgAdmin 4 - CONN:4418675 client=::1 LOG:  disconnection: session time: 0:01:15.456 user=postgres database=comercial host=::1 port=59978
+2026-11-17 19:13:06.922 CST [9684] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60148
+2026-11-17 19:13:06.938 CST [9684] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-17 19:13:06.938 CST [9684] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - CONN:4418675 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-17 19:13:06.940 CST [9684] user=postgres db=comercial app=pgAdmin 4 - CONN:4418675 client=::1 LOG:  disconnection: session time: 0:00:00.023 user=postgres database=comercial host=::1 port=60148
+2026-11-17 19:13:06.941 CST [12108] user=postgres db=comercial app=pgAdmin 4 - CONN:6989817 client=::1 LOG:  disconnection: session time: 0:11:51.784 user=postgres database=comercial host=::1 port=59112
+2026-11-17 19:13:09.403 CST [11148] user=postgres db=comercial app=pgAdmin 4 - DB:comercial client=::1 LOG:  could not receive data from client: unrecognized winsock error 10054
+2026-11-17 19:13:09.404 CST [14632] user=postgres db=postgres app=pgAdmin 4 - DB:postgres client=::1 LOG:  could not receive data from client: unrecognized winsock error 10054
+2026-11-17 19:13:09.404 CST [14632] user=postgres db=postgres app=pgAdmin 4 - DB:postgres client=::1 LOG:  disconnection: session time: 0:12:04.364 user=postgres database=postgres host=::1 port=59084
+2026-11-17 19:13:09.404 CST [11148] user=postgres db=comercial app=pgAdmin 4 - DB:comercial client=::1 LOG:  disconnection: session time: 0:12:04.212 user=postgres database=comercial host=::1 port=59092
+2026-11-17 19:13:42.079 CST [24968] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60208
+2026-11-17 19:13:42.098 CST [24968] user=postgres db=postgres app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-17 19:13:42.098 CST [24968] user=postgres db=postgres app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=postgres application_name=pgAdmin 4 - DB:postgres SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-17 19:13:43.295 CST [30228] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60219
+2026-11-17 19:13:43.299 CST [11012] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60220
+2026-11-17 19:13:43.310 CST [30228] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-17 19:13:43.310 CST [30228] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - DB:comercial SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-17 19:13:43.314 CST [11012] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-17 19:13:43.314 CST [11012] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - DB:comercial SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-17 19:13:43.322 CST [30228] user=postgres db=comercial app=pgAdmin 4 - DB:comercial client=::1 LOG:  disconnection: session time: 0:00:00.034 user=postgres database=comercial host=::1 port=60219
+2026-11-17 19:13:49.310 CST [23060] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60243
+2026-11-17 19:13:49.327 CST [23060] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-17 19:13:49.327 CST [23060] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - CONN:6664915 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-17 19:13:51.901 CST [4472] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60279
+2026-11-17 19:13:51.922 CST [4472] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-17 19:13:51.922 CST [4472] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - CONN:6664915 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-17 19:14:22.269 CST [4472] user=postgres db=comercial app=pgAdmin 4 - CONN:6664915 client=::1 ERROR:  syntax error at or near "psql" at character 1
+2026-11-17 19:14:22.269 CST [4472] user=postgres db=comercial app=pgAdmin 4 - CONN:6664915 client=::1 STATEMENT:  psql "postgresql://app_ventas:incorrecta@127.0.0.1/comercial" -c "SELECT 1"
+	psql "postgresql://usuario_inexistente:x@127.0.0.1/comercial" -c "SELECT 1"
+	psql "postgresql://app_ventas:<REDACTED>@127.0.0.1/comercial?application_name=app-ventas-web" -c "SELECT count(*) FROM clientes"
+	SELECT linea FROM dba.bitacora WHERE linea LIKE '%client=127.0.0.1%' ORDER BY num;
+2026-11-17 19:14:28.042 CST [31716] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=60320
+2026-11-17 19:14:28.058 CST [31716] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-17 19:14:28.058 CST [31716] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - CONN:4077142 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-17 19:14:31.533 CST [23060] user=postgres db=comercial app=pgAdmin 4 - CONN:6664915 client=::1 ERROR:  invalid byte sequence for encoding "UTF8": 0xf3 0x6e 0x20 0x72
+2026-11-17 19:14:31.533 CST [23060] user=postgres db=comercial app=pgAdmin 4 - CONN:6664915 client=::1 STATEMENT:  SELECT linea FROM dba.bitacora WHERE linea LIKE '%client=127.0.0.1%' ORDER BY num;
+2026-11-17 19:14:47.865 CST [23060] user=postgres db=comercial app=pgAdmin 4 - CONN:6664915 client=::1 ERROR:  invalid byte sequence for encoding "UTF8": 0xf3 0x6e 0x20 0x72
+2026-11-17 19:14:47.865 CST [23060] user=postgres db=comercial app=pgAdmin 4 - CONN:6664915 client=::1 STATEMENT:  SELECT substring(linea FROM 'password authentication failed for user "([^"]+)"') AS usuario,
+	       count(*) AS intentos_fallidos
+	FROM dba.bitacora
+	WHERE linea LIKE '%FATAL:%password authentication failed%'
+	GROUP BY 1
+	ORDER BY 2 DESC
+2026-11-17 19:14:51.594 CST [8540] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-17 19:14:51.717 CST [8540] user= db= app= client= LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.100 s, sync=0.003 s, total=0.123 s; sync files=1, longest=0.003 s, average=0.003 s; distance=1 kB, estimate=2019 kB; lsn=0/2E2D970, redo lsn=0/2E2D918
+2026-11-17 19:15:47.828 CST [11012] user=postgres db=comercial app=pgAdmin 4 - DB:comercial client=::1 LOG:  could not receive data from client: unrecognized winsock error 10054
+2026-11-17 19:15:47.828 CST [23060] user=postgres db=comercial app=pgAdmin 4 - CONN:6664915 client=::1 LOG:  could not receive data from client: unrecognized winsock error 10054
+2026-11-17 19:15:47.828 CST [23060] user=postgres db=comercial app=pgAdmin 4 - CONN:6664915 client=::1 LOG:  disconnection: session time: 0:01:58.525 user=postgres database=comercial host=::1 port=60243
+2026-11-17 19:15:47.828 CST [11012] user=postgres db=comercial app=pgAdmin 4 - DB:comercial client=::1 LOG:  disconnection: session time: 0:02:04.535 user=postgres database=comercial host=::1 port=60220
+2026-11-17 19:15:47.828 CST [24968] user=postgres db=postgres app=pgAdmin 4 - DB:postgres client=::1 LOG:  could not receive data from client: unrecognized winsock error 10054
+2026-11-17 19:15:47.828 CST [24968] user=postgres db=postgres app=pgAdmin 4 - DB:postgres client=::1 LOG:  disconnection: session time: 0:02:05.755 user=postgres database=postgres host=::1 port=60208
+2026-11-17 19:15:47.828 CST [31716] user=postgres db=comercial app=pgAdmin 4 - CONN:4077142 client=::1 LOG:  could not receive data from client: unrecognized winsock error 10054
+2026-11-17 19:15:47.829 CST [31716] user=postgres db=comercial app=pgAdmin 4 - CONN:4077142 client=::1 LOG:  disconnection: session time: 0:01:19.793 user=postgres database=comercial host=::1 port=60320
+2026-11-17 19:15:47.831 CST [4472] user=postgres db=comercial app=pgAdmin 4 - CONN:6664915 client=::1 LOG:  could not receive data from client: unrecognized winsock error 10054
+2026-11-17 19:15:47.832 CST [4472] user=postgres db=comercial app=pgAdmin 4 - CONN:6664915 client=::1 LOG:  disconnection: session time: 0:01:55.937 user=postgres database=comercial host=::1 port=60279
+

@@ -1,0 +1,174 @@
+2026-11-30 15:07:18.310 CST [5060] user= db= app= client= LOG:  database system was shut down at 2026-11-30 15:07:17 CST
+2026-11-30 15:07:23.209 CST [16916] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61333
+2026-11-30 15:07:23.221 CST [16916] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 15:07:23.221 CST [16916] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 15:07:35.553 CST [17584] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61352
+2026-11-30 15:07:35.567 CST [17584] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 15:07:35.567 CST [17584] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - CONN:9232431 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 15:07:54.873 CST [17584] user=postgres db=comercial app=pgAdmin 4 - CONN:9232431 client=::1 LOG:  statement: ALTER USER "postgres" PASSWORD '<REDACTED>'
+2026-11-30 15:08:25.598 CST [17584] user=postgres db=comercial app=pgAdmin 4 - CONN:9232431 client=::1 LOG:  could not receive data from client: unrecognized winsock error 10054
+2026-11-30 15:08:25.598 CST [17584] user=postgres db=comercial app=pgAdmin 4 - CONN:9232431 client=::1 LOG:  disconnection: session time: 0:00:50.051 user=postgres database=comercial host=::1 port=61352
+2026-11-30 15:08:36.545 CST [16916] user=postgres db=comercial app=psql client=::1 LOG:  could not receive data from client: unrecognized winsock error 10054
+2026-11-30 15:08:36.545 CST [16916] user=postgres db=comercial app=psql client=::1 LOG:  disconnection: session time: 0:01:13.341 user=postgres database=comercial host=::1 port=61333
+2026-11-30 15:08:50.891 CST [33588] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=61427
+2026-11-30 15:08:50.898 CST [33588] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 15:08:50.898 CST [33588] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - CONN:8601157 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 15:12:18.313 CST [39232] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-30 15:12:18.447 CST [39232] user= db= app= client= LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.108 s, sync=0.008 s, total=0.134 s; sync files=3, longest=0.004 s, average=0.003 s; distance=5 kB, estimate=5 kB; lsn=0/2EBEC18, redo lsn=0/2EBEBC0
+2026-11-30 15:14:53.538 CST [33588] user=postgres db=comercial app=pgAdmin 4 - CONN:8601157 client=::1 LOG:  statement: INSERT INTO clientes (nombre, correo, telefono, rfc, edad, ciudad, codigo_postal) VALUES
+	('Ana Lopez', 'ANA.LOPEZ@example.test', '6671234567', 'LOAA850315AB', 41, 'Culiacan', '80000'),
+	('Jorge Díaz', 'sin-correo', '667', NULL, -3, 'Culiacán', '8000');
+2026-11-30 15:17:18.449 CST [39232] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-30 15:17:19.141 CST [39232] user= db= app= client= LOG:  checkpoint complete: wrote 6 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.649 s, sync=0.024 s, total=0.692 s; sync files=7, longest=0.006 s, average=0.004 s; distance=7 kB, estimate=7 kB; lsn=0/2EC0A60, redo lsn=0/2EC0A08
+2026-11-30 15:19:37.286 CST [33588] user=postgres db=comercial app=pgAdmin 4 - CONN:8601157 client=::1 LOG:  statement: INSERT INTO clientes (nombre, correo, telefono, rfc, edad, ciudad, codigo_postal) VALUES
+	('Ana Lopez', 'ANA.LOPEZ@example.test', '6671234567', 'LOAA850315AB', 41, 'Culiacan', '80000'),
+	('Jorge Díaz', 'sin-correo', '667', NULL, -3, 'Culiacán', '8000');
+2026-11-30 15:22:18.150 CST [39232] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-30 15:22:18.836 CST [39232] user= db= app= client= LOG:  checkpoint complete: wrote 6 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.644 s, sync=0.024 s, total=0.686 s; sync files=7, longest=0.007 s, average=0.004 s; distance=8 kB, estimate=8 kB; lsn=0/2EC2CC0, redo lsn=0/2EC2C68
+2026-11-30 15:36:08.870 CST [32192] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=63476
+2026-11-30 15:36:08.877 CST [32192] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 15:36:08.877 CST [32192] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - CONN:9465106 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 15:36:50.958 CST [32192] user=postgres db=comercial app=pgAdmin 4 - CONN:9465106 client=::1 LOG:  statement: COMMENT ON TABLE clientes IS 'Clientes de Comercializadora Norte. Propietario: Gerencia Comercial. Custodio: DBA. Clasificación: confidencial (contiene datos personales).';
+	COMMENT ON COLUMN clientes.id IS 'Identificador interno del cliente. Generado por el sistema.';
+	COMMENT ON COLUMN clientes.nombre IS 'Nombre completo. Dato personal identificador directo.';
+	COMMENT ON COLUMN clientes.correo IS 'Correo de contacto. Dato personal. Uso: notificaciones al cliente.';
+	COMMENT ON COLUMN clientes.telefono IS 'Teléfono de contacto. Dato personal. Uso: contacto con el cliente.';
+	COMMENT ON COLUMN clientes.rfc IS 'RFC del cliente. Dato personal. Uso: facturación. Cambios auditados en auditoria.cambios_clientes.';
+	COMMENT ON COLUMN clientes.edad IS 'Edad en años cumplidos. Dato personal. Uso: analítica agregada.';
+	COMMENT ON COLUMN clientes.ciudad IS 'Ciudad de residencia del cliente. Dato personal (ubicación). Uso: logística y analítica agregada.';
+	COMMENT ON COLUMN clientes.codigo_postal IS 'Código postal del cliente. Dato personal (ubicación). Uso: envíos y facturación.';
+	COMMENT ON COLUMN clientes.fecha_alta IS 'Fecha en que se registró el cliente. Dato operativo. Uso: antigüedad y analítica.';
+	COMMENT ON COLUMN clientes.segmento IS 'Segmento comercial asignado al cliente. Dato operativo interno. Uso: campañas y analítica agregada.';
+	
+2026-11-30 15:37:18.863 CST [39232] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-30 15:37:19.325 CST [39232] user= db= app= client= LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.430 s, sync=0.014 s, total=0.463 s; sync files=5, longest=0.004 s, average=0.003 s; distance=18 kB, estimate=18 kB; lsn=0/2EC7660, redo lsn=0/2EC7608
+2026-11-30 15:53:45.013 CST [19164] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=65026
+2026-11-30 15:53:45.020 CST [19164] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 15:53:45.020 CST [19164] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - CONN:3548781 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 15:57:18.375 CST [39232] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-30 15:57:25.860 CST [39232] user= db= app= client= LOG:  checkpoint complete: wrote 69 buffers (0.4%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=7.428 s, sync=0.037 s, total=7.485 s; sync files=13, longest=0.006 s, average=0.003 s; distance=597 kB, estimate=597 kB; lsn=0/2F5CAF8, redo lsn=0/2F5CA68
+2026-11-30 16:09:25.499 CST [20908] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=49614
+2026-11-30 16:09:25.506 CST [20908] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 16:09:25.507 CST [20908] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - CONN:9179309 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 16:30:00.192 CST [20908] user=postgres db=comercial app=pgAdmin 4 - CONN:9179309 client=::1 LOG:  statement: CREATE SCHEMA gobierno;
+	REVOKE ALL ON SCHEMA gobierno FROM PUBLIC;
+	CREATE TABLE gobierno.solicitudes_cambio (
+	  folio TEXT PRIMARY KEY,
+	  descripcion TEXT NOT NULL,
+	  solicitado_por TEXT NOT NULL,
+	  aprobado_por TEXT,
+	  ambiente TEXT NOT NULL CHECK (ambiente IN ('desarrollo', 'pruebas', 'produccion')),
+	  fecha_aprobacion TIMESTAMPTZ,
+	  ventana_inicio TIMESTAMPTZ,
+	  ventana_fin TIMESTAMPTZ
+	);
+2026-11-30 16:31:36.799 CST [20908] user=postgres db=comercial app=pgAdmin 4 - CONN:9179309 client=::1 LOG:  statement: COMMENT ON TABLE gobierno.solicitudes_cambio IS 'Registro de solicitudes de cambio en la base comercial. Propietario: Comité de cambios. Custodio: DBA. Evidencia de POL-06.';
+	
+2026-11-30 16:31:45.880 CST [20908] user=postgres db=comercial app=pgAdmin 4 - CONN:9179309 client=::1 LOG:  statement: INSERT INTO gobierno.solicitudes_cambio VALUES
+	('CAM-2026-014', 'Agregar columna canal_alta a clientes', 'Gerencia Comercial',
+	 'Comité de cambios', 'produccion', now() - interval '1 day',
+	 now() - interval '5 minutes', now() + interval '1 hour');
+	ALTER TABLE clientes ADD COLUMN canal_alta VARCHAR(20);
+2026-11-30 16:31:50.496 CST [20908] user=postgres db=comercial app=pgAdmin 4 - CONN:9179309 client=::1 LOG:  statement: COMMENT ON COLUMN clientes.canal_alta IS 'Canal por el que se registró el cliente. Cambio CAM-2026-014.';
+2026-11-30 16:32:18.912 CST [39232] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-30 16:32:23.239 CST [39232] user= db= app= client= LOG:  checkpoint complete: wrote 39 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=4.228 s, sync=0.081 s, total=4.328 s; sync files=36, longest=0.004 s, average=0.003 s; distance=173 kB, estimate=554 kB; lsn=0/2F87FF8, redo lsn=0/2F87FA0
+2026-11-30 19:43:56.554 CST [20692] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=57896
+2026-11-30 19:43:56.576 CST [20692] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 19:43:56.576 CST [20692] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - CONN:9179309 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 19:44:04.594 CST [33588] user=postgres db=comercial app=pgAdmin 4 - CONN:8601157 client=::1 LOG:  disconnection: session time: 4:35:13.708 user=postgres database=comercial host=::1 port=61427
+2026-11-30 19:44:04.595 CST [32192] user=postgres db=comercial app=pgAdmin 4 - CONN:9465106 client=::1 LOG:  disconnection: session time: 4:07:55.731 user=postgres database=comercial host=::1 port=63476
+2026-11-30 19:44:04.597 CST [20908] user=postgres db=comercial app=pgAdmin 4 - CONN:9179309 client=::1 LOG:  disconnection: session time: 3:34:39.103 user=postgres database=comercial host=::1 port=49614
+2026-11-30 19:44:04.598 CST [19164] user=postgres db=comercial app=pgAdmin 4 - CONN:3548781 client=::1 LOG:  disconnection: session time: 3:50:19.591 user=postgres database=comercial host=::1 port=65026
+2026-11-30 19:44:04.688 CST [7108] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=54314
+2026-11-30 19:44:04.697 CST [7108] user=postgres db=postgres app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 19:44:04.697 CST [7108] user=postgres db=postgres app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=postgres application_name=pgAdmin 4 - DB:postgres SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 19:44:04.776 CST [29596] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=54320
+2026-11-30 19:44:04.784 CST [29596] user=postgres db=actividades tarea app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 19:44:04.784 CST [29596] user=postgres db=actividades tarea app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=actividades tarea application_name=pgAdmin 4 - DB:actividades tarea SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 19:44:04.843 CST [18780] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=54323
+2026-11-30 19:44:04.849 CST [18780] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 19:44:04.849 CST [18780] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - DB:comercial SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 19:46:22.822 CST [8] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=54959
+2026-11-30 19:46:22.829 CST [8] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 19:46:22.829 CST [8] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - CONN:3140654 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 19:46:26.369 CST [38780] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=55005
+2026-11-30 19:46:26.380 CST [38780] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 19:46:26.380 CST [38780] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=pgAdmin 4 - CONN:3140654 SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 19:49:27.113 CST [37148] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=55098
+2026-11-30 19:49:27.126 CST [37148] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 19:49:27.126 CST [37148] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 19:49:27.180 CST [37148] user=postgres db=comercial app=psql client=::1 LOG:  disconnection: session time: 0:00:00.071 user=postgres database=comercial host=::1 port=55098
+2026-11-30 19:49:50.655 CST [2024] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=55103
+2026-11-30 19:49:50.667 CST [2024] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 19:49:50.667 CST [2024] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 19:49:50.689 CST [2024] user=postgres db=comercial app=psql client=::1 LOG:  disconnection: session time: 0:00:00.039 user=postgres database=comercial host=::1 port=55103
+2026-11-30 19:50:02.157 CST [26404] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=55106
+2026-11-30 19:50:02.169 CST [26404] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 19:50:02.169 CST [26404] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 19:50:02.195 CST [26404] user=postgres db=comercial app=psql client=::1 LOG:  disconnection: session time: 0:00:00.043 user=postgres database=comercial host=::1 port=55106
+2026-11-30 19:50:16.680 CST [39868] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=55107
+2026-11-30 19:50:16.692 CST [39868] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 19:50:16.692 CST [39868] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 19:50:29.970 CST [39868] user=postgres db=comercial app=psql client=::1 LOG:  disconnection: session time: 0:00:13.295 user=postgres database=comercial host=::1 port=55107
+2026-11-30 19:51:00.786 CST [29648] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=55113
+2026-11-30 19:51:00.797 CST [29648] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 19:51:00.797 CST [29648] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 19:51:00.831 CST [29648] user=postgres db=comercial app=psql client=::1 LOG:  disconnection: session time: 0:00:00.050 user=postgres database=comercial host=::1 port=55113
+2026-11-30 19:52:57.419 CST [24748] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=55255
+2026-11-30 19:52:57.431 CST [24748] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: user="postgres" method=trust (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 19:52:57.431 CST [24748] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 19:52:57.461 CST [24748] user=postgres db=comercial app=psql client=::1 LOG:  disconnection: session time: 0:00:00.047 user=postgres database=comercial host=::1 port=55255
+2026-11-30 19:53:17.100 CST [38140] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=55308
+2026-11-30 19:53:17.126 CST [38140] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 19:53:17.126 CST [38140] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 19:53:17.147 CST [25104] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=55309
+2026-11-30 19:53:17.157 CST [25104] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 19:53:17.157 CST [25104] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 19:53:57.318 CST [22804] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=55446
+2026-11-30 19:53:57.339 CST [22804] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 19:53:57.339 CST [22804] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 19:53:57.459 CST [22032] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=55447
+2026-11-30 19:53:57.468 CST [22032] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 19:53:57.468 CST [22032] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 19:53:58.906 CST [11548] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=55454
+2026-11-30 19:53:58.926 CST [11548] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 19:53:58.926 CST [11548] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 19:53:58.945 CST [39048] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=55455
+2026-11-30 19:53:58.957 CST [39048] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 19:53:58.957 CST [39048] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 19:55:50.164 CST [20692] user=postgres db=comercial app=pgAdmin 4 - CONN:9179309 client=::1 LOG:  could not receive data from client: unrecognized winsock error 10054
+2026-11-30 19:55:50.164 CST [20692] user=postgres db=comercial app=pgAdmin 4 - CONN:9179309 client=::1 LOG:  disconnection: session time: 0:11:53.626 user=postgres database=comercial host=::1 port=57896
+2026-11-30 20:04:12.582 CST [12308] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=56031
+2026-11-30 20:04:12.602 CST [12308] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 20:04:12.602 CST [12308] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 20:04:12.728 CST [9396] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=56032
+2026-11-30 20:04:12.737 CST [9396] user=postgres db=comercial app=[unknown] client=::1 FATAL:  password authentication failed for user "postgres"
+2026-11-30 20:04:12.737 CST [9396] user=postgres db=comercial app=[unknown] client=::1 DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2026-11-30 20:04:55.179 CST [31640] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=56082
+2026-11-30 20:04:55.199 CST [31640] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 20:04:55.199 CST [31640] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 20:04:55.204 CST [31640] user=postgres db=comercial app=psql client=::1 LOG:  disconnection: session time: 0:00:00.030 user=postgres database=comercial host=::1 port=56082
+2026-11-30 20:05:00.761 CST [21624] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=56092
+2026-11-30 20:05:00.780 CST [21624] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 20:05:00.780 CST [21624] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 20:05:00.789 CST [21624] user=postgres db=comercial app=psql client=::1 LOG:  disconnection: session time: 0:00:00.034 user=postgres database=comercial host=::1 port=56092
+2026-11-30 20:05:04.848 CST [32384] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=56102
+2026-11-30 20:05:04.868 CST [32384] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 20:05:04.868 CST [32384] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 20:05:04.875 CST [32384] user=postgres db=comercial app=psql client=::1 LOG:  disconnection: session time: 0:00:00.032 user=postgres database=comercial host=::1 port=56102
+2026-11-30 20:05:18.291 CST [3796] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=56121
+2026-11-30 20:05:18.310 CST [3796] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 20:05:18.310 CST [3796] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 20:05:18.317 CST [3796] user=postgres db=comercial app=psql client=::1 LOG:  disconnection: session time: 0:00:00.031 user=postgres database=comercial host=::1 port=56121
+2026-11-30 20:05:21.862 CST [37616] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=56131
+2026-11-30 20:05:21.881 CST [37616] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 20:05:21.881 CST [37616] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 20:05:21.888 CST [37616] user=postgres db=comercial app=psql client=::1 LOG:  disconnection: session time: 0:00:00.031 user=postgres database=comercial host=::1 port=56131
+2026-11-30 20:05:41.709 CST [3488] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=56159
+2026-11-30 20:05:41.729 CST [3488] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 20:05:41.729 CST [3488] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-30 20:05:41.733 CST [3488] user=postgres db=comercial app=psql client=::1 LOG:  disconnection: session time: 0:00:00.029 user=postgres database=comercial host=::1 port=56159
+2026-11-30 20:07:18.564 CST [14124] user=[unknown] db=[unknown] app=[unknown] client=::1 LOG:  connection received: host=::1 port=56269
+2026-11-30 20:07:18.584 CST [14124] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (C:/Program Files/PostgreSQL/18/data/pg_hba.conf:117)
+2026-11-30 20:07:18.584 CST [14124] user=postgres db=comercial app=[unknown] client=::1 LOG:  connection authorized: user=postgres database=comercial application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+
